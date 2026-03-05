@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Flask
+instance/
+.webassets-cache
+*.db
+
+# Environment variables
+.env
+.env.local
+ex_aes_256/.venv_linux/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Docker
+.dockerignore
+
+# Certbot
+certbot/
+
+# Database
+*.sqlite3
+db_data/
+db_dev_data/
+
+# Logs
+*.log
+
+# first DH file
+DH/dh_python_implementation_i.py
+

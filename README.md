@@ -8,7 +8,7 @@ Une application pour communiquer de manière anonyme et sécurisée avec chiffre
 
 ## 🌐 Live Environments
 
-- **Production**: Non maintenu
+- **Production**: Projet non maintenu
 
 ## 💻 Technologies
 
